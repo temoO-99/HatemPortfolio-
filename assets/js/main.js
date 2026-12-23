@@ -7,31 +7,6 @@ function scrollHeader() {
 }
 window.addEventListener("scroll", scrollHeader);
 
-/*=============== SERVICES MODAL ===============*/
-// Get the modal
-const modalViews = document.querySelectorAll(".services__modal"),
-  modalBtns = document.querySelectorAll(".services__button"),
-  modalClose = document.querySelectorAll(".services__modal-close");
-
-// When the user clicks on the button, open the modal
-let modal = function (modalClick) {
-  modalViews[modalClick].classList.add("active-modal");
-};
-
-modalBtns.forEach((mb, i) => {
-  mb.addEventListener("click", () => {
-    modal(i);
-  });
-});
-
-modalClose.forEach((mc) => {
-  mc.addEventListener("click", () => {
-    modalViews.forEach((mv) => {
-      mv.classList.remove("active-modal");
-    });
-  });
-});
-
 /*=============== MIXITUP FILTER PORTFOLIO ===============*/
 
 let mixer = mixitup(".work__container", {
@@ -57,29 +32,6 @@ workLinks.forEach((wl) => {
   wl.addEventListener("click", () => {
     activeWork(wl);
   });
-});
-
-/*=============== SWIPER TESTIMONIAL ===============*/
-
-let swiperTestimonial = new Swiper(".testimonial__container", {
-  spaceBetween: 24,
-  loop: true,
-  grabCursor: true,
-
-  pagination: {
-    el: ".swiper-pagination",
-    clickable: true,
-  },
-
-  breakpoints: {
-    576: {
-      slidesPerView: 2,
-    },
-    768: {
-      slidesPerView: 2,
-      spaceBetween: 48,
-    },
-  },
 });
 
 /*=============== SCROLL SECTIONS ACTIVE LINK ===============*/
@@ -183,28 +135,14 @@ sr.reveal(`.about__data, .about__description, .about__button-contact`, {
   distance: "30px",
 });
 
-sr.reveal(`.skills__content`, {
+sr.reveal(`.skills__content, .experience__card`, {
   delay: 100,
   scale: 0.9,
   origin: "bottom",
-  distance: "30px",
-});
-
-sr.reveal(`.services__title, services__button`, {
-  delay: 100,
-  scale: 0.9,
-  origin: "top",
   distance: "30px",
 });
 
 sr.reveal(`.work__card`, {
-  delay: 100,
-  scale: 0.9,
-  origin: "bottom",
-  distance: "30px",
-});
-
-sr.reveal(`.testimonial__container`, {
   delay: 100,
   scale: 0.9,
   origin: "bottom",
@@ -233,7 +171,7 @@ sr.reveal(`.footer, footer__container`, {
 });
 
 /*=============== PRINT SOFTWARE ENGINEER ===============*/
-const sentence = "Software Engineer Front-end & ERP Developer";
+const sentence = "Full-Stack Software Engineer (.NET & C#)";
 let index = 0;
 function typeEffect() {
   if (index < sentence.length) {
@@ -254,10 +192,10 @@ function createAboutTerminalAnimation() {
     "hatem_mohamed",
     "",
     "$ role --current",
-    "Software Engineer · Front-end & ERP Developer",
+    "Full-Stack Software Engineer",
     "",
     "$ stack --highlights",
-    "HTML · CSS · JavaScript · Vue · ERPNext · Python",
+    "C# · ASP.NET Core · SQL Server · TypeScript · ERPNext",
   ];
 
   const fullText = lines.join("\n");

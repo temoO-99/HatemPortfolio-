@@ -1800,3 +1800,119 @@ body.light-theme .about__note {
   animation-duration: 2.3s;
   animation-delay: 2.5s;
 }
+
+/*=============== EXPERIENCE ===============*/
+.experience__container {
+  gap: 1.5rem;
+  padding-top: 1rem;
+}
+
+.experience__card {
+  background-color: var(--container-color);
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+}
+
+.experience__date {
+  font-size: var(--small-font-size);
+  color: var(--first-color);
+}
+
+.experience__role {
+  font-size: var(--h3-font-size);
+  margin: 0.25rem 0;
+}
+
+.experience__company {
+  font-size: var(--small-font-size);
+}
+
+.experience__list {
+  margin-top: 1rem;
+  padding-left: 1.1rem;
+  list-style: disc;
+  font-size: var(--small-font-size);
+  display: grid;
+  row-gap: 0.5rem;
+}
+
+.light-theme .experience__card {
+  box-shadow: 0 2px 16px hsla(var(--first-hue), var(--sat), 30%, 0.1);
+}
+
+@media screen and (min-width: 768px) {
+  .experience__container {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 850px;
+  }
+}
+
+/*=============== WORK CARDS WITH TITLES ===============*/
+.work__card {
+  height: auto;
+  padding-bottom: 1rem;
+}
+
+.work__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 4;
+  object-fit: cover;
+  object-position: top;
+}
+
+.work__title {
+  margin-bottom: 0.5rem;
+}
+
+.work__card .work__button:nth-child(2) {
+  margin-left: 0;
+}
+
+.work__note {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: var(--small-font-size);
+}
+
+.work__container {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media screen and (min-width: 576px) {
+  .work__container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .work__container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/*=============== SKILLS WITH DESCRIPTIONS ===============*/
+.skills__box {
+  column-gap: 1.5rem;
+}
+
+.skills__group {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .skills__content {
+    padding: 2rem;
+  }
+}
+
+.work__title {
+  padding: 0 0.8rem;
+  text-align: left;
+}
+
+.work__button {
+  padding: 0 0.8rem;
+}
